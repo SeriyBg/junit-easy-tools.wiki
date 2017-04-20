@@ -77,3 +77,16 @@ public void test(String s) {
     ...
 }
 ```
+#### Method as @DataProducer
+Public static method with return type `Collection<Supplier<T>>` can be annotated with `@DataProducer`
+
+```java
+@DataProducer
+public static List<Supplier<String>> dataProducer() {
+    return Arrays.asList(
+        () -> "return",
+        () -> "42"
+    );
+}
+```
+The following example is equivalent to having two `@DataProducer` fields of the same type.
