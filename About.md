@@ -1,0 +1,1 @@
+junit-easy-tools is an open source library that provides a set of useful extensions for JUnit4 test framework
